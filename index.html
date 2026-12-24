@@ -80,13 +80,14 @@
     }
 
     #loading-screen.hidden {
+      visibility: hidden;
       opacity: 0;
       pointer-events: none;
     }
 
     .loading-title {
       font-family: 'Arial Black', sans-serif;
-      font-size: 48px;
+      font-size: clamp(26px, 9vw, 48px);
       color: #4A90D9;
       text-shadow: 0 0 20px rgba(74, 144, 217, 0.5);
       margin-bottom: 30px;
@@ -178,7 +179,7 @@
 
     .menu-title {
       font-family: 'Arial Black', sans-serif;
-      font-size: 48px;
+      font-size: clamp(26px, 9vw, 48px);
       color: #4A90D9;
       margin-bottom: 40px;
     }
@@ -218,7 +219,8 @@
   </div>
 
   <div id="click-to-play">
-    <div class="click-text">TAP TO PLAY</div>
+    <div class="click-text">PLAY TUTORIAL</div>
+    <a href="https://fps.tapiwa.me/" style="position:absolute;top:16px;color:white;padding:12px;background:#101420;border-radius:8px" onclick="event.stopPropagation()" ontouchstart="event.stopPropagation()">Latest FPS Arena versions ↗</a>
     <div id="skip-tutorial-btn" style="
         margin-top: 30px;
         padding: 15px 30px;
